@@ -1,5 +1,8 @@
 # UniversalMovementSystem
 
+<img width="500" height="426" alt="Nothing to see here" src="https://github.com/user-attachments/assets/4aa8e407-edc2-4e01-8e74-10c1fec9e425" />
+
+
 UniversalMovementSystem is a Roblox client-side movement framework. Modules are
 independent, can be enabled or disabled at runtime, and receive a shared context
 with the character, humanoid, camera and state machine.
